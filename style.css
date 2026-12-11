@@ -1,0 +1,20 @@
+body{
+    background-image: url(header1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius: 3%;
+}
+
+.row{
+    gap: 3px;
+}
+
+#logo2{
+    width: 200px;
+}
+
+footer{
+    display: flex;
+}
